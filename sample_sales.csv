@@ -1,0 +1,12 @@
+
+Date,Product,Category,Quantity,Unit_Price,Region
+2026-01-05,Laptop,Electronics,5,45000,Chennai
+2026-01-08,Mobile,Electronics,10,15000,Coimbatore
+2026-01-12,Chair,Furniture,8,3000,Bangalore
+2026-01-15,Table,Furniture,4,7000,Chennai
+2026-01-20,Headphones,Electronics,12,2000,Coimbatore
+2026-02-03,Laptop,Electronics,7,45000,Chennai
+2026-02-10,Mobile,Electronics,15,15000,Bangalore
+2026-02-14,Chair,Furniture,10,3000,Coimbatore
+2026-02-18,Table,Furniture,6,7000,Chennai
+2026-02-22,Headphones,Electronics,20,2000,Bangalore
